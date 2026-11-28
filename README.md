@@ -14,6 +14,9 @@ I treat lookahead bias as a bug: functions that read market data take an explici
 | [RateWalk](https://www.tanishkyadav.me/research/ratewalk): forecasting Fed rate decisions with a shrunk Markov chain | Working paper |
 | [VolEdge](https://www.tanishkyadav.me/research/voledge): the variance risk premium from model-free risk-neutral moments | Working paper |
 
+**Studies**
+- [Growth Paid the Interest](https://www.tanishkyadav.me/projects/india-state-debt): debt dynamics of India's 28 states from 25 RBI spreadsheets; growth beat the cost of debt in every state, yet debt rose from 22.9% to 28.8% of GSDP
+
 **Systems**
 - [ChronoFund](https://www.tanishkyadav.me/projects/chronofund): point-in-time fundamentals from SEC EDGAR XBRL and Bloomberg, gated at four layers, 65 tests
 - [Regime-Aware Factor Backtest](https://www.tanishkyadav.me/projects/regime-aware): walk-forward HMM, filing-gated fundamentals, 2-and-15 fees, FF5 attribution
