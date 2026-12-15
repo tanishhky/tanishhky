@@ -31,11 +31,7 @@ I treat lookahead bias as a bug: functions that read market data take an explici
 
 ### Studies
 
-<table>
-  <tr>
-    <td colspan="2" align="center"><a href="https://www.tanishkyadav.me/projects/india-state-debt"><img src=".github/readme/card-india-state-debt.svg" width="404" alt="Growth Paid the Interest. Study. Every state grew faster than its debt cost, yet the debt of India's 28 states rose from 22.9% to 28.8% of GSDP, March 2015 to March 2024."></a></td>
-  </tr>
-</table>
+<p align="center"><a href="https://www.tanishkyadav.me/projects/india-state-debt"><img src=".github/readme/card-india-state-debt.svg" width="49%" alt="Growth Paid the Interest. Study. Every state grew faster than its debt cost, yet the debt of India's 28 states rose from 22.9% to 28.8% of GSDP, March 2015 to March 2024."></a></p>
 
 ### Systems
 
