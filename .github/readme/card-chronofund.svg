@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="ChronoFund. System. Every fundamental is dated to the second the SEC accepted the filing, gated at four layers and pinned by 65 tests, so a backtest never sees a number early.">
+<title>ChronoFund. System. Every fundamental is dated to the second the SEC accepted the filing, gated at four layers and pinned by 65 tests, so a backtest never sees a number early.</title>
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes growy { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  .draw { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 2.2s cubic-bezier(.3,.7,.2,1) both; }
+  .grow { transform-box: fill-box; transform-origin: 0% 50%; animation: grow 1.1s cubic-bezier(.2,.8,.2,1) both; }
+  .growy { transform-box: fill-box; transform-origin: 50% 100%; animation: growy 1.1s cubic-bezier(.2,.8,.2,1) both; }
+  .fade { animation: fade 1.2s ease-out both; }
+  @media (prefers-reduced-motion: reduce) { .draw, .grow, .growy, .fade { animation: none; } }
+</style>
+
+<defs><radialGradient id="cg" cx="1" cy="0" r="0.9">
+  <stop offset="0" stop-color="#4F8DE8" stop-opacity="0.22"/><stop offset="1" stop-color="#4F8DE8" stop-opacity="0"/>
+</radialGradient></defs>
+<rect x="0.5" y="0.5" width="599" height="229" rx="14" fill="#0B0A11" stroke="rgba(255,255,255,0.09)"/>
+<rect x="0.5" y="0.5" width="599" height="229" rx="14" fill="url(#cg)"/>
+<rect x="24" y="0.5" width="552" height="3" fill="#4F8DE8"/>
+<rect x="24.0" y="24.0" width="71.3" height="26.5" rx="3" fill="#4F8DE8" fill-opacity="0.18" stroke="#4F8DE8" stroke-width="1"/><text x="35.0" y="41.4" class="mono" font-size="11.5" letter-spacing="1.2" fill="#F3EDE2">SYSTEM</text>
+<text x="107.3" y="42" class="mono" font-size="11.5" letter-spacing="1.8" fill="#D9B46A">POINT-IN-TIME DATA</text>
+<text x="24" y="98" class="sans" font-size="27" font-weight="700" letter-spacing="-0.3" fill="#F3EDE2">ChronoFund</text>
+<text x="24" y="132" class="sans" font-size="16.5" fill="#B4ADC3">Every fundamental is dated to the second the SEC accepted the filing,</text>
+<text x="24" y="156" class="sans" font-size="16.5" fill="#B4ADC3">gated at four layers and pinned by 65 tests, so a backtest never sees a</text>
+<text x="24" y="180" class="sans" font-size="16.5" fill="#B4ADC3">number early.</text>
+<text x="576" y="214" text-anchor="end" class="mono" font-size="11.5" fill="#7D7790">tanishkyadav.me  →</text>
+</svg>
