@@ -25,8 +25,15 @@ I treat lookahead bias as a bug: functions that read market data take an explici
     <td width="50%"><a href="https://www.tanishkyadav.me/research/voledge"><img src=".github/readme/card-voledge.svg" width="100%" alt="VolEdge. Working paper. Model-free risk-neutral moments from live option chains. GARCH targeting cut the worst drawdown 40% at the same average exposure, with no significant Sharpe gain."></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.tanishkyadav.me/research/regime-detection"><img src=".github/readme/card-regime-detection.svg" width="100%" alt="Multi-Scale Regime Detection. Results withdrawn. The backtest let each day's weights earn that day's return. Traded on what it knew, the overlay scores Sharpe 0.24 against 0.58 for constant exposure."></a></td>
-    <td width="50%"><a href="https://www.tanishkyadav.me/projects/india-state-debt"><img src=".github/readme/card-india-state-debt.svg" width="100%" alt="Growth Paid the Interest. Study. Every state grew faster than its debt cost, yet the debt of India's 28 states rose from 22.9% to 28.8% of GSDP, March 2015 to March 2024."></a></td>
+    <td colspan="2" align="center"><a href="https://www.tanishkyadav.me/research/regime-detection"><img src=".github/readme/card-regime-detection.svg" width="50%" alt="Multi-Scale Regime Detection. Results withdrawn. The backtest let each day's weights earn that day's return. Traded on what it knew, the overlay scores Sharpe 0.24 against 0.58 for constant exposure."></a></td>
+  </tr>
+</table>
+
+### Studies
+
+<table>
+  <tr>
+    <td colspan="2" align="center"><a href="https://www.tanishkyadav.me/projects/india-state-debt"><img src=".github/readme/card-india-state-debt.svg" width="50%" alt="Growth Paid the Interest. Study. Every state grew faster than its debt cost, yet the debt of India's 28 states rose from 22.9% to 28.8% of GSDP, March 2015 to March 2024."></a></td>
   </tr>
 </table>
 
